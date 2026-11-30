@@ -54,6 +54,10 @@ on:
         type: boolean
         description: 'upload to release'
         default: 'true'
+
+env:
+  CMAKE_POLICY_VERSION_MINIMUM: 3.5
+
 jobs:
   build:
     name: ${{ inputs.target }}
