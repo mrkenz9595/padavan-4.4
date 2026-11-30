@@ -78,13 +78,13 @@
 			};
 
 			partition@180000 {
-				label = "Crash";
-				reg = <0x180000 0x80000>; /* 512k */
+				label = "firmware";
+				reg = <0x180000 0x1800000>; /* 24M */
 			};
 
 			partition@200000 {
-				label = "firmware";
-				reg = <0x200000 0x1800000>; /* 24M */
+				label = "Crash";
+				reg = <0x1980000 0x80000>; /* 512K */
 			};
 
 			partition@1a00000 {
